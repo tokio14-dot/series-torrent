@@ -46,7 +46,27 @@ https://ok.ru/video/15990028634697
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/ej30lTX6OKxWwvgpfD6t80ek2ED.jpg",Serie (Temporada 2) - Capítulo 10
 https://ok.ru/video/15990030600777
 
-
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/pdBErjmtmukzvd51KtxXpX6nVeb.jpg",Serie (Temporada 3) - Capítulo 1
+https://ok.ru/video/15990134344265
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/pdBErjmtmukzvd51KtxXpX6nVeb.jpg",Serie (Temporada 3) - Capítulo 2
+https://ok.ru/video/15990131722825
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/pdBErjmtmukzvd51KtxXpX6nVeb.jpg",Serie (Temporada 3) - Capítulo 3
+https://ok.ru/video/15990135327305
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/pdBErjmtmukzvd51KtxXpX6nVeb.jpg",Serie (Temporada 3) - Capítulo 4
+https://ok.ru/video/15990138407497
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/pdBErjmtmukzvd51KtxXpX6nVeb.jpg",Serie (Temporada 3) - Capítulo 5
+https://ok.ru/video/15990140766793
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/pdBErjmtmukzvd51KtxXpX6nVeb.jpg",Serie (Temporada 3) - Capítulo 6
+https://ok.ru/video/15990142995017
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/pdBErjmtmukzvd51KtxXpX6nVeb.jpg",Serie (Temporada 3) - Capítulo 7
+https://ok.ru/video/15990143978057
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/pdBErjmtmukzvd51KtxXpX6nVeb.jpg",Serie (Temporada 3) - Capítulo 8
+https://ok.ru/video/15990145026633
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/pdBErjmtmukzvd51KtxXpX6nVeb.jpg",Serie (Temporada 3) - Capítulo 9
+https://ok.ru/video/15990146271817
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/pdBErjmtmukzvd51KtxXpX6nVeb.jpg",Serie (Temporada 3) - Capítulo 10
+https://ok.ru/video/15990147582537
 
 
 
