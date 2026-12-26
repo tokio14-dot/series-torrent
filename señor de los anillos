@@ -1,0 +1,11 @@
+#EXTM3U
+#EXTINF:-1 group-title="Los Anillos del Poder"
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/q4qZTir3yZGbzySd40bn2KeI6F2.jpg",Temporada 1
+https://github.com/R0b1NjuD/Ku3rb4/releases/download/S3R13S.T3V3/El.S3n0r.d3.l0s.An1ll0s_T1.m3u
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w300/qvNbWfHKJ2ruHJkIoy3BNzbAUgK.jpg",Temporada 2
+https://github.com/R0b1NjuD/Ku3rb4/releases/download/S3R13S.T3V3/El.S3n0r.d3.l0s.An1ll0s_T2.m3u
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/xdsgZ60TBFiuAIvGPtxRsjDt4NV.jpg", Temporada 3
+https://raw.githubusercontent.com/tokio14-dot/series-torrent/refs/heads/main/se%C3%B1or%20de%20los%20anillos%20T3
